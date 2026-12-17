@@ -1,6 +1,6 @@
 {
   "version": "3.0",
-  "updatedAt": "2026-12-12T23:08:45.120Z",
+  "updatedAt": "2026-12-17T10:41:04.077Z",
   "meta": {
     "retentionYears": 2,
     "rankingsOmitZeroScore": true
@@ -38410,6 +38410,2056 @@
           }
         ]
       }
+    },
+    {
+      "id": "2026-12_ice_theafkguys",
+      "guideId": "2026-12_ice_theafkguys",
+      "seasonId": "2026-12_ice",
+      "date": "2026-12-16",
+      "debuff": "Ice",
+      "debuffId": "ice",
+      "creator": "TheAFKGuys",
+      "variants": {
+        "2": [
+          {
+            "teamIndex": 1,
+            "pet": {
+              "idCdn": 6029,
+              "subs": []
+            },
+            "mains": [
+              250120,
+              261120,
+              253120,
+              234120,
+              260120
+            ],
+            "subsTop": [
+              240120,
+              248120,
+              248120
+            ],
+            "subsSec": [
+              221120,
+              199120,
+              221120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 250120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 261120,
+                "subs": [
+                  240120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 253120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 234120,
+                "subs": [
+                  248120,
+                  221120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 260120,
+                "subs": [
+                  248120,
+                  199120,
+                  221120
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 2,
+            "pet": {
+              "idCdn": 6015,
+              "subs": [
+                6027
+              ]
+            },
+            "mains": [
+              157120,
+              251120,
+              257120,
+              252120,
+              256120
+            ],
+            "subsTop": [
+              234120
+            ],
+            "subsSec": [
+              248120,
+              170120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 157120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 251120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 257120,
+                "subs": [
+                  234120,
+                  248120,
+                  170120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 252120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 256120,
+                "subs": []
+              }
+            ]
+          }
+        ],
+        "3": [
+          {
+            "teamIndex": 1,
+            "pet": {
+              "idCdn": 6029,
+              "subs": []
+            },
+            "mains": [
+              250120,
+              261120,
+              253120,
+              234120,
+              260120
+            ],
+            "subsTop": [
+              240120,
+              248120,
+              248120
+            ],
+            "subsSec": [
+              221120,
+              199120,
+              221120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 250120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 261120,
+                "subs": [
+                  240120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 253120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 234120,
+                "subs": [
+                  248120,
+                  221120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 260120,
+                "subs": [
+                  248120,
+                  199120,
+                  221120
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 2,
+            "pet": {
+              "idCdn": 6015,
+              "subs": [
+                6027
+              ]
+            },
+            "mains": [
+              157120,
+              251120,
+              257120,
+              252120,
+              256120
+            ],
+            "subsTop": [
+              234120
+            ],
+            "subsSec": [
+              248120,
+              170120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 157120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 251120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 257120,
+                "subs": [
+                  234120,
+                  248120,
+                  170120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 252120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 256120,
+                "subs": []
+              }
+            ]
+          },
+          {
+            "teamIndex": 3,
+            "pet": {
+              "idCdn": 6027,
+              "subs": [
+                6023
+              ]
+            },
+            "mains": [
+              102120,
+              245120,
+              242120,
+              258120,
+              177120
+            ],
+            "subsTop": [
+              244120,
+              248120
+            ],
+            "subsSec": [
+              260120,
+              216120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 102120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 245120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 242120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 258120,
+                "subs": [
+                  244120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 177120,
+                "subs": [
+                  248120,
+                  260120,
+                  216120
+                ]
+              }
+            ]
+          }
+        ],
+        "4": [
+          {
+            "teamIndex": 1,
+            "pet": {
+              "idCdn": 6029,
+              "subs": []
+            },
+            "mains": [
+              250120,
+              261120,
+              253120,
+              234120,
+              260120
+            ],
+            "subsTop": [
+              240120,
+              248120,
+              248120
+            ],
+            "subsSec": [
+              221120,
+              199120,
+              221120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 250120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 261120,
+                "subs": [
+                  240120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 253120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 234120,
+                "subs": [
+                  248120,
+                  221120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 260120,
+                "subs": [
+                  248120,
+                  199120,
+                  221120
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 2,
+            "pet": {
+              "idCdn": 6015,
+              "subs": [
+                6027
+              ]
+            },
+            "mains": [
+              157120,
+              251120,
+              257120,
+              252120,
+              256120
+            ],
+            "subsTop": [
+              234120
+            ],
+            "subsSec": [
+              248120,
+              170120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 157120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 251120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 257120,
+                "subs": [
+                  234120,
+                  248120,
+                  170120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 252120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 256120,
+                "subs": []
+              }
+            ]
+          },
+          {
+            "teamIndex": 3,
+            "pet": {
+              "idCdn": 6027,
+              "subs": [
+                6023
+              ]
+            },
+            "mains": [
+              102120,
+              245120,
+              242120,
+              258120,
+              177120
+            ],
+            "subsTop": [
+              244120,
+              248120
+            ],
+            "subsSec": [
+              260120,
+              216120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 102120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 245120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 242120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 258120,
+                "subs": [
+                  244120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 177120,
+                "subs": [
+                  248120,
+                  260120,
+                  216120
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 4,
+            "pet": {
+              "idCdn": 6030,
+              "subs": []
+            },
+            "mains": [
+              236120,
+              207120,
+              234120,
+              254120,
+              232120
+            ],
+            "subsTop": [
+              232120
+            ],
+            "subsSec": [
+              258120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 236120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 207120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 234120,
+                "subs": [
+                  232120,
+                  258120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 254120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 232120,
+                "subs": []
+              }
+            ]
+          }
+        ],
+        "5": [
+          {
+            "teamIndex": 1,
+            "pet": {
+              "idCdn": 6029,
+              "subs": []
+            },
+            "mains": [
+              250120,
+              261120,
+              253120,
+              221120,
+              260120
+            ],
+            "subsTop": [],
+            "subsSec": [],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 250120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 261120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 253120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 221120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 260120,
+                "subs": []
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 1,
+                "scoringTeamIndex": 2,
+                "pet": {
+                  "idCdn": 6029,
+                  "subs": []
+                },
+                "mains": [
+                  250120,
+                  261120,
+                  253120,
+                  234120,
+                  260120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 250120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 261120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 253120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 234120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 260120,
+                    "subs": []
+                  }
+                ]
+              },
+              {
+                "altIndex": 2,
+                "label": "Variante 2",
+                "isAlternative": true,
+                "altOfTeam": 1,
+                "scoringTeamIndex": 3,
+                "pet": {
+                  "idCdn": 6029,
+                  "subs": []
+                },
+                "mains": [
+                  250120,
+                  260120,
+                  248120,
+                  234120,
+                  253120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 250120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 260120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 248120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 234120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 253120,
+                    "subs": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 2,
+            "pet": {
+              "idCdn": 6015,
+              "subs": []
+            },
+            "mains": [
+              157120,
+              251120,
+              257120,
+              252120,
+              256120
+            ],
+            "subsTop": [],
+            "subsSec": [],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 157120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 251120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 257120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 252120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 256120,
+                "subs": []
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 2,
+                "scoringTeamIndex": 3,
+                "pet": {
+                  "idCdn": 6015,
+                  "subs": []
+                },
+                "mains": [
+                  157120,
+                  210120,
+                  257120,
+                  170120,
+                  256120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 157120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 210120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 257120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 170120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 256120,
+                    "subs": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 3,
+            "pet": {
+              "idCdn": 6027,
+              "subs": []
+            },
+            "mains": [
+              102120,
+              245120,
+              242120,
+              258120,
+              248120
+            ],
+            "subsTop": [],
+            "subsSec": [],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 102120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 245120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 242120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 258120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 248120,
+                "subs": []
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 3,
+                "scoringTeamIndex": 4,
+                "pet": {
+                  "idCdn": 6027,
+                  "subs": []
+                },
+                "mains": [
+                  102120,
+                  245120,
+                  242120,
+                  244120,
+                  248120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 102120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 245120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 242120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 244120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 248120,
+                    "subs": []
+                  }
+                ]
+              },
+              {
+                "altIndex": 2,
+                "label": "Variante 2",
+                "isAlternative": true,
+                "altOfTeam": 3,
+                "scoringTeamIndex": 5,
+                "pet": {
+                  "idCdn": 6023,
+                  "subs": []
+                },
+                "mains": [
+                  102120,
+                  245120,
+                  242120,
+                  244120,
+                  216120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 102120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 245120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 242120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 244120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 216120,
+                    "subs": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 4,
+            "pet": {
+              "idCdn": 6030,
+              "subs": []
+            },
+            "mains": [
+              236120,
+              207120,
+              234120,
+              254120,
+              232120
+            ],
+            "subsTop": [],
+            "subsSec": [],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 236120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 207120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 234120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 254120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 232120,
+                "subs": []
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 4,
+                "scoringTeamIndex": 5,
+                "pet": {
+                  "idCdn": 6030,
+                  "subs": []
+                },
+                "mains": [
+                  236120,
+                  207120,
+                  258120,
+                  254120,
+                  232120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 236120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 207120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 258120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 254120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 232120,
+                    "subs": []
+                  }
+                ]
+              },
+              {
+                "altIndex": 2,
+                "label": "Variante 2",
+                "isAlternative": true,
+                "altOfTeam": 4,
+                "scoringTeamIndex": 6,
+                "pet": {
+                  "idCdn": 6011,
+                  "subs": []
+                },
+                "mains": [
+                  173120,
+                  251120,
+                  224120,
+                  252120,
+                  177120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 173120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 251120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 224120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 252120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 177120,
+                    "subs": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 5,
+            "pet": {
+              "idCdn": 6031,
+              "subs": []
+            },
+            "mains": [
+              173120,
+              241120,
+              224120,
+              262120,
+              177120
+            ],
+            "subsTop": [],
+            "subsSec": [],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 173120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 241120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 224120,
+                "subs": []
+              },
+              {
+                "slotIndex": 4,
+                "core": 262120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 177120,
+                "subs": []
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 5,
+                "scoringTeamIndex": 6,
+                "pet": {
+                  "idCdn": 6031,
+                  "subs": []
+                },
+                "mains": [
+                  232120,
+                  220120,
+                  258120,
+                  208120,
+                  254120
+                ],
+                "subsTop": [],
+                "subsSec": [],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 232120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 220120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 258120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 208120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 254120,
+                    "subs": []
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "7": [
+          {
+            "teamIndex": 1,
+            "pet": {
+              "idCdn": 6029,
+              "subs": [
+                6023
+              ]
+            },
+            "mains": [
+              250120,
+              240120,
+              253120,
+              221120,
+              199120
+            ],
+            "subsTop": [
+              260120,
+              260120,
+              234120,
+              234120,
+              260120
+            ],
+            "subsSec": [
+              261120,
+              219120,
+              231120,
+              248120,
+              216120,
+              248120,
+              260120,
+              216120,
+              243120,
+              261120,
+              216120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 250120,
+                "subs": [
+                  260120,
+                  261120,
+                  219120,
+                  231120
+                ]
+              },
+              {
+                "slotIndex": 2,
+                "core": 240120,
+                "subs": [
+                  260120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 253120,
+                "subs": [
+                  234120,
+                  248120,
+                  216120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 221120,
+                "subs": [
+                  234120,
+                  248120,
+                  260120,
+                  216120,
+                  243120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 199120,
+                "subs": [
+                  260120,
+                  261120,
+                  216120
+                ]
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 1,
+                "scoringTeamIndex": 2,
+                "pet": {
+                  "idCdn": 6029,
+                  "subs": [
+                    6023
+                  ]
+                },
+                "mains": [
+                  250120,
+                  221120,
+                  253120,
+                  248120,
+                  199120
+                ],
+                "subsTop": [
+                  260120,
+                  234120,
+                  234120,
+                  234120,
+                  260120
+                ],
+                "subsSec": [
+                  261120,
+                  219120,
+                  231120,
+                  248120,
+                  260120,
+                  216120,
+                  243120,
+                  248120,
+                  216120,
+                  261120,
+                  216120
+                ],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 250120,
+                    "subs": [
+                      260120,
+                      261120,
+                      219120,
+                      231120
+                    ]
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 221120,
+                    "subs": [
+                      234120,
+                      248120,
+                      260120,
+                      216120,
+                      243120
+                    ]
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 253120,
+                    "subs": [
+                      234120,
+                      248120,
+                      216120
+                    ]
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 248120,
+                    "subs": [
+                      234120
+                    ]
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 199120,
+                    "subs": [
+                      260120,
+                      261120,
+                      216120
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 2,
+            "pet": {
+              "idCdn": 6015,
+              "subs": [
+                6027,
+                6031
+              ]
+            },
+            "mains": [
+              157120,
+              205120,
+              257120,
+              170120,
+              256120
+            ],
+            "subsTop": [
+              251120,
+              251120,
+              252120,
+              252120
+            ],
+            "subsSec": [
+              210120,
+              97120,
+              249120,
+              210120,
+              97120,
+              249120,
+              89120,
+              210120,
+              89120,
+              210120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 157120,
+                "subs": [
+                  251120,
+                  210120,
+                  97120,
+                  249120
+                ]
+              },
+              {
+                "slotIndex": 2,
+                "core": 205120,
+                "subs": [
+                  251120,
+                  210120,
+                  97120,
+                  249120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 257120,
+                "subs": [
+                  252120,
+                  89120,
+                  210120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 170120,
+                "subs": [
+                  252120,
+                  89120,
+                  210120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 256120,
+                "subs": []
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 2,
+                "scoringTeamIndex": 3,
+                "pet": {
+                  "idCdn": 6015,
+                  "subs": []
+                },
+                "mains": [
+                  205120,
+                  232120,
+                  213120,
+                  210120,
+                  206120
+                ],
+                "subsTop": [
+                  252120,
+                  252120,
+                  252120
+                ],
+                "subsSec": [
+                  234120,
+                  89120,
+                  73120,
+                  234120,
+                  89120,
+                  73120,
+                  234120,
+                  89120,
+                  73120
+                ],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 205120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 232120,
+                    "subs": []
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 213120,
+                    "subs": [
+                      252120,
+                      234120,
+                      89120,
+                      73120
+                    ]
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 210120,
+                    "subs": [
+                      252120,
+                      234120,
+                      89120,
+                      73120
+                    ]
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 206120,
+                    "subs": [
+                      252120,
+                      234120,
+                      89120,
+                      73120
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 3,
+            "pet": {
+              "idCdn": 6027,
+              "subs": [
+                6023,
+                6025,
+                6029
+              ]
+            },
+            "mains": [
+              210120,
+              245120,
+              242120,
+              244120,
+              260120
+            ],
+            "subsTop": [
+              102120,
+              216120,
+              258120,
+              177120
+            ],
+            "subsSec": [
+              219120,
+              236120,
+              64120,
+              177120,
+              261120,
+              248120,
+              216120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 210120,
+                "subs": [
+                  102120,
+                  219120,
+                  236120,
+                  64120
+                ]
+              },
+              {
+                "slotIndex": 2,
+                "core": 245120,
+                "subs": []
+              },
+              {
+                "slotIndex": 3,
+                "core": 242120,
+                "subs": [
+                  216120,
+                  177120,
+                  261120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 244120,
+                "subs": [
+                  258120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 260120,
+                "subs": [
+                  177120,
+                  248120,
+                  216120
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 4,
+            "pet": {
+              "idCdn": 6030,
+              "subs": [
+                6019,
+                6028
+              ]
+            },
+            "mains": [
+              236120,
+              207120,
+              194120,
+              259120,
+              258120
+            ],
+            "subsTop": [
+              102120,
+              214120,
+              232120,
+              254120,
+              232120
+            ],
+            "subsSec": [
+              211120,
+              234120,
+              254120,
+              199120,
+              229120,
+              232120,
+              208120,
+              229120,
+              199120,
+              248120,
+              238120,
+              221120,
+              208120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 236120,
+                "subs": [
+                  102120
+                ]
+              },
+              {
+                "slotIndex": 2,
+                "core": 207120,
+                "subs": [
+                  214120,
+                  211120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 194120,
+                "subs": [
+                  232120,
+                  234120,
+                  254120,
+                  199120,
+                  229120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 259120,
+                "subs": [
+                  254120,
+                  232120,
+                  208120,
+                  229120,
+                  199120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 258120,
+                "subs": [
+                  232120,
+                  248120,
+                  238120,
+                  221120,
+                  208120
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 5,
+            "pet": {
+              "idCdn": 6011,
+              "subs": [
+                6031,
+                6027,
+                6011
+              ]
+            },
+            "mains": [
+              173120,
+              241120,
+              224120,
+              261120,
+              177120
+            ],
+            "subsTop": [
+              251120,
+              214120,
+              262120,
+              251120
+            ],
+            "subsSec": [
+              219120,
+              236120,
+              221120,
+              97120,
+              211120,
+              263120,
+              248120,
+              252120,
+              163120,
+              246120,
+              194120,
+              247120,
+              263120,
+              221120,
+              262120,
+              160120,
+              194120,
+              247120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 173120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 241120,
+                "subs": [
+                  251120,
+                  219120,
+                  236120,
+                  221120,
+                  97120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 224120,
+                "subs": [
+                  214120,
+                  211120,
+                  263120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 261120,
+                "subs": [
+                  262120,
+                  248120,
+                  252120,
+                  163120,
+                  246120,
+                  194120,
+                  247120,
+                  263120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 177120,
+                "subs": [
+                  251120,
+                  221120,
+                  262120,
+                  160120,
+                  194120,
+                  247120
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 6,
+            "pet": {
+              "idCdn": 6031,
+              "subs": [
+                6030,
+                6028,
+                6027,
+                6019
+              ]
+            },
+            "mains": [
+              220120,
+              232120,
+              234120,
+              254120,
+              208120
+            ],
+            "subsTop": [
+              239120,
+              258120,
+              258120,
+              207120
+            ],
+            "subsSec": [
+              161120,
+              202120,
+              170120,
+              215120,
+              259120,
+              258120,
+              212120,
+              202120,
+              170120,
+              226120,
+              238120,
+              259120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 220120,
+                "subs": []
+              },
+              {
+                "slotIndex": 2,
+                "core": 232120,
+                "subs": [
+                  239120,
+                  161120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 234120,
+                "subs": [
+                  258120,
+                  202120,
+                  170120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 254120,
+                "subs": [
+                  258120,
+                  215120,
+                  259120
+                ]
+              },
+              {
+                "slotIndex": 5,
+                "core": 208120,
+                "subs": [
+                  207120,
+                  258120,
+                  212120,
+                  202120,
+                  170120,
+                  226120,
+                  238120,
+                  259120
+                ]
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 6,
+                "scoringTeamIndex": 7,
+                "pet": {
+                  "idCdn": 6031,
+                  "subs": [
+                    6030,
+                    6028,
+                    6027,
+                    6019
+                  ]
+                },
+                "mains": [
+                  254120,
+                  232120,
+                  234120,
+                  207120,
+                  208120
+                ],
+                "subsTop": [
+                  258120,
+                  239120,
+                  258120,
+                  258120,
+                  207120
+                ],
+                "subsSec": [
+                  259120,
+                  161120,
+                  202120,
+                  170120,
+                  258120,
+                  212120,
+                  202120,
+                  170120,
+                  226120,
+                  238120,
+                  259120
+                ],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 254120,
+                    "subs": [
+                      258120,
+                      259120
+                    ]
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 232120,
+                    "subs": [
+                      239120,
+                      161120
+                    ]
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 234120,
+                    "subs": [
+                      258120,
+                      202120,
+                      170120
+                    ]
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 207120,
+                    "subs": [
+                      258120
+                    ]
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 208120,
+                    "subs": [
+                      207120,
+                      258120,
+                      212120,
+                      202120,
+                      170120,
+                      226120,
+                      238120,
+                      259120
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "teamIndex": 7,
+            "pet": {
+              "idCdn": 6023,
+              "subs": [
+                6031,
+                6028,
+                6027
+              ]
+            },
+            "mains": [
+              102120,
+              251120,
+              252120,
+              262120,
+              248120
+            ],
+            "subsTop": [
+              236120,
+              263120,
+              194120
+            ],
+            "subsSec": [
+              97120,
+              214120
+            ],
+            "slots": [
+              {
+                "slotIndex": 1,
+                "core": 102120,
+                "subs": [
+                  236120,
+                  97120
+                ]
+              },
+              {
+                "slotIndex": 2,
+                "core": 251120,
+                "subs": [
+                  263120,
+                  214120
+                ]
+              },
+              {
+                "slotIndex": 3,
+                "core": 252120,
+                "subs": [
+                  194120
+                ]
+              },
+              {
+                "slotIndex": 4,
+                "core": 262120,
+                "subs": []
+              },
+              {
+                "slotIndex": 5,
+                "core": 248120,
+                "subs": []
+              }
+            ],
+            "alts": [
+              {
+                "altIndex": 1,
+                "label": "Variante 1",
+                "isAlternative": true,
+                "altOfTeam": 7,
+                "scoringTeamIndex": 7,
+                "pet": {
+                  "idCdn": 6023,
+                  "subs": [
+                    6031,
+                    6028,
+                    6027
+                  ]
+                },
+                "mains": [
+                  157120,
+                  251120,
+                  185120,
+                  252120,
+                  209120
+                ],
+                "subsTop": [
+                  251120,
+                  157120,
+                  209120,
+                  234120,
+                  185120
+                ],
+                "subsSec": [
+                  239120,
+                  210120,
+                  239120,
+                  210120,
+                  234120,
+                  210120,
+                  226120,
+                  197120,
+                  234120
+                ],
+                "slots": [
+                  {
+                    "slotIndex": 1,
+                    "core": 157120,
+                    "subs": [
+                      251120,
+                      239120,
+                      210120
+                    ]
+                  },
+                  {
+                    "slotIndex": 2,
+                    "core": 251120,
+                    "subs": [
+                      157120,
+                      239120,
+                      210120
+                    ]
+                  },
+                  {
+                    "slotIndex": 3,
+                    "core": 185120,
+                    "subs": [
+                      209120,
+                      234120
+                    ]
+                  },
+                  {
+                    "slotIndex": 4,
+                    "core": 252120,
+                    "subs": [
+                      234120,
+                      210120,
+                      226120,
+                      197120
+                    ]
+                  },
+                  {
+                    "slotIndex": 5,
+                    "core": 209120,
+                    "subs": [
+                      185120,
+                      234120
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     }
   ],
   "rankings": [
@@ -38417,7 +40467,7 @@
       "heroId": 260,
       "heroName": "Brenna",
       "finalScore": 100,
-      "validDebuffsCount": 2,
+      "validDebuffsCount": 3,
       "breakdown": {
         "volcano": {
           "score": 100,
@@ -38438,8 +40488,9 @@
           "status": "EXEMPT"
         },
         "ice": {
-          "score": null,
-          "status": "EXEMPT"
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
         }
       }
     },
@@ -38447,7 +40498,7 @@
       "heroId": 258,
       "heroName": "Theowyn",
       "finalScore": 100,
-      "validDebuffsCount": 4,
+      "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
           "score": 100,
@@ -38470,8 +40521,9 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": null,
-          "status": "EXEMPT"
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
         }
       }
     },
@@ -38502,7 +40554,7 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 100,
+          "score": 98,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -38674,8 +40726,8 @@
       }
     },
     {
-      "heroId": 244,
-      "heroName": "Hybris",
+      "heroId": 245,
+      "heroName": "Misfortis",
       "finalScore": 100,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -38685,7 +40737,7 @@
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 100,
+          "score": 98,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -38700,7 +40752,40 @@
           "status": "ACTIVE"
         },
         "ice": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 242,
+      "heroName": "Dracula",
+      "finalScore": 100,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
           "score": 98,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -38709,39 +40794,6 @@
     {
       "heroId": 240,
       "heroName": "Odysseus",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 236,
-      "heroName": "Saitama",
       "finalScore": 100,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -38839,107 +40891,8 @@
       }
     },
     {
-      "heroId": 224,
-      "heroName": "Sung Jinwoo",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
       "heroId": 221,
       "heroName": "Estrilda",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 219,
-      "heroName": "Leviathan",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 216,
-      "heroName": "Velufira",
       "finalScore": 100,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -38997,40 +40950,7 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 207,
-      "heroName": "Skylan",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
+          "score": 98,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -39039,105 +40959,6 @@
     {
       "heroId": 199,
       "heroName": "Lan",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 194,
-      "heroName": "Shuna",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 177,
-      "heroName": "Gavus",
-      "finalScore": 100,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 173,
-      "heroName": "Shemira",
       "finalScore": 100,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -39202,8 +41023,8 @@
       }
     },
     {
-      "heroId": 245,
-      "heroName": "Misfortis",
+      "heroId": 236,
+      "heroName": "Saitama",
       "finalScore": 99,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -39213,7 +41034,7 @@
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 98,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -39228,48 +41049,15 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 98,
+          "score": 94,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 242,
-      "heroName": "Dracula",
-      "finalScore": 99,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 98,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 98,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 229,
-      "heroName": "Gorok",
+      "heroId": 207,
+      "heroName": "Skylan",
       "finalScore": 99,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -39294,7 +41082,7 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 97,
+          "score": 94,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -39334,6 +41122,105 @@
       }
     },
     {
+      "heroId": 244,
+      "heroName": "Hybris",
+      "finalScore": 98,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 90,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 194,
+      "heroName": "Shuna",
+      "finalScore": 98,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 90,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 177,
+      "heroName": "Gavus",
+      "finalScore": 98,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 90,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
       "heroId": 102,
       "heroName": "Alna",
       "finalScore": 98,
@@ -39367,8 +41254,8 @@
       }
     },
     {
-      "heroId": 239,
-      "heroName": "Icariel",
+      "heroId": 224,
+      "heroName": "Sung Jinwoo",
       "finalScore": 97,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -39378,12 +41265,12 @@
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 93,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 93,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -39393,15 +41280,15 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 100,
+          "score": 83,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 214,
-      "heroName": "Envydiel",
+      "heroId": 219,
+      "heroName": "Leviathan",
       "finalScore": 97,
       "validDebuffsCount": 5,
       "breakdown": {
@@ -39411,12 +41298,12 @@
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 91,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 94,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -39426,7 +41313,73 @@
           "status": "ACTIVE"
         },
         "ice": {
+          "score": 87,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 216,
+      "heroName": "Velufira",
+      "finalScore": 97,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
           "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 86,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 173,
+      "heroName": "Shemira",
+      "finalScore": 97,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 83,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -39532,9 +41485,108 @@
       }
     },
     {
+      "heroId": 229,
+      "heroName": "Gorok",
+      "finalScore": 93,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 65,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 214,
+      "heroName": "Envydiel",
+      "finalScore": 93,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 91,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 94,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 80,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 239,
+      "heroName": "Icariel",
+      "finalScore": 90,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 93,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 93,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 64,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
       "heroId": 208,
       "heroName": "Gorren",
-      "finalScore": 93,
+      "finalScore": 89,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -39558,73 +41610,40 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 100,
+          "score": 80,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 220,
-      "heroName": "Alvida",
-      "finalScore": 90,
+      "heroId": 97,
+      "heroName": "Albedo",
+      "finalScore": 86,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
-          "score": 100,
+          "score": 83,
           "season": "T0",
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 75,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 75,
+          "score": 83,
           "season": "T0",
           "status": "ACTIVE"
         },
         "purerealm": {
-          "score": 100,
+          "score": 83,
           "season": "T0",
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 215,
-      "heroName": "Lysander",
-      "finalScore": 90,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
+          "score": 83,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -39633,7 +41652,7 @@
     {
       "heroId": 89,
       "heroName": "Flora",
-      "finalScore": 90,
+      "finalScore": 86,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -39657,17 +41676,17 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 100,
+          "score": 79,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 209,
-      "heroName": "Zohra",
-      "finalScore": 88,
-      "validDebuffsCount": 5,
+      "heroId": 259,
+      "heroName": "Greisman",
+      "finalScore": 85,
+      "validDebuffsCount": 4,
       "breakdown": {
         "volcano": {
           "score": 100,
@@ -39675,121 +41694,21 @@
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 60,
+          "score": 77,
           "season": "T0",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 87,
+          "score": 72,
           "season": "T0",
           "status": "ACTIVE"
         },
         "purerealm": {
-          "score": 93,
-          "season": "T0",
-          "status": "ACTIVE"
+          "score": null,
+          "status": "EXEMPT"
         },
         "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 97,
-      "heroName": "Albedo",
-      "finalScore": 88,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 89,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 212,
-      "heroName": "Haelia",
-      "finalScore": 87,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 226,
-      "heroName": "Kaelon",
-      "finalScore": 86,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
+          "score": 90,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -39798,7 +41717,7 @@
     {
       "heroId": 64,
       "heroName": "Zolrath",
-      "finalScore": 86,
+      "finalScore": 85,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -39822,7 +41741,40 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 74,
+          "score": 70,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 220,
+      "heroName": "Alvida",
+      "finalScore": 84,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 68,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -39831,7 +41783,7 @@
     {
       "heroId": 206,
       "heroName": "Knox",
-      "finalScore": 85,
+      "finalScore": 84,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -39855,16 +41807,82 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 94,
+          "score": 90,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 185,
-      "heroName": "Hildwin",
-      "finalScore": 84,
+      "heroId": 215,
+      "heroName": "Lysander",
+      "finalScore": 81,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 55,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 163,
+      "heroName": "Daemia",
+      "finalScore": 81,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 78,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 90,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 79,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 60,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 209,
+      "heroName": "Zohra",
+      "finalScore": 80,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -39878,137 +41896,7 @@
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 83,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 79,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 163,
-      "heroName": "Daemia",
-      "finalScore": 84,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 78,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 90,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 79,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 259,
-      "heroName": "Greisman",
-      "finalScore": 83,
-      "validDebuffsCount": 3,
-      "breakdown": {
-        "volcano": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 77,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 72,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": null,
-          "status": "EXEMPT"
-        },
-        "ice": {
-          "score": null,
-          "status": "EXEMPT"
-        }
-      }
-    },
-    {
-      "heroId": 247,
-      "heroName": "Judy & Punch",
-      "finalScore": 83,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 70,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 82,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 79,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 82,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 246,
-      "heroName": "Severin",
-      "finalScore": 83,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 70,
+          "score": 87,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -40018,73 +41906,7 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 160,
-      "heroName": "Rem",
-      "finalScore": 83,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 78,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 78,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 85,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 238,
-      "heroName": "Pippa",
-      "finalScore": 80,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 55,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 69,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 90,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 85,
+          "score": 60,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -40124,23 +41946,155 @@
       }
     },
     {
-      "heroId": 202,
-      "heroName": "Aurelia",
+      "heroId": 247,
+      "heroName": "Judy & Punch",
       "finalScore": 78,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
-          "score": 65,
+          "score": 70,
           "season": "T0",
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 55,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 85,
+          "score": 82,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 79,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 60,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 226,
+      "heroName": "Kaelon",
+      "finalScore": 78,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 83,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 83,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 83,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 83,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 59,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 212,
+      "heroName": "Haelia",
+      "finalScore": 78,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 83,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 59,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 160,
+      "heroName": "Rem",
+      "finalScore": 78,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 78,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 78,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 60,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 238,
+      "heroName": "Pippa",
+      "finalScore": 77,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 55,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 69,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 90,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -40150,30 +42104,30 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 86,
+          "score": 73,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 230,
-      "heroName": "Selene",
-      "finalScore": 75,
+      "heroId": 185,
+      "heroName": "Hildwin",
+      "finalScore": 76,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
-          "score": 70,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 79,
+          "score": 60,
           "season": "T0",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 66,
+          "score": 83,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -40183,7 +42137,69 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 79,
+          "score": 60,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 262,
+      "heroName": "Hestia",
+      "finalScore": 75,
+      "validDebuffsCount": 1,
+      "breakdown": {
+        "volcano": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "forest": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "swamp": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "purerealm": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "ice": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 246,
+      "heroName": "Severin",
+      "finalScore": 75,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 70,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 93,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 60,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -40192,7 +42208,7 @@
     {
       "heroId": 213,
       "heroName": "Mira",
-      "finalScore": 75,
+      "finalScore": 74,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -40216,40 +42232,73 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 94,
+          "score": 90,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 203,
-      "heroName": "Kregor",
-      "finalScore": 74,
+      "heroId": 243,
+      "heroName": "Serennia",
+      "finalScore": 73,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
-          "score": 74,
+          "score": 75,
           "season": "T0",
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 66,
-          "season": "T0",
+          "score": 34,
+          "season": "T1",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 74,
+          "score": 75,
           "season": "T0",
           "status": "ACTIVE"
         },
         "purerealm": {
-          "score": 79,
+          "score": 100,
           "season": "T0",
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 78,
+          "score": 79,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 202,
+      "heroName": "Aurelia",
+      "finalScore": 73,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 65,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 55,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 85,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 59,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -40258,7 +42307,7 @@
     {
       "heroId": 161,
       "heroName": "Athalia",
-      "finalScore": 73,
+      "finalScore": 71,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -40282,7 +42331,40 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 70,
+          "score": 59,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 211,
+      "heroName": "Sion",
+      "finalScore": 69,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 72,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 72,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 66,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 66,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 69,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -40291,7 +42373,7 @@
     {
       "heroId": 73,
       "heroName": "Talene",
-      "finalScore": 70,
+      "finalScore": 69,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -40315,25 +42397,56 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 75,
+          "score": 70,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 211,
-      "heroName": "Sion",
+      "heroId": 261,
+      "heroName": "Fidella",
       "finalScore": 67,
+      "validDebuffsCount": 3,
+      "breakdown": {
+        "volcano": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "forest": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "purerealm": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "ice": {
+          "score": 100,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 230,
+      "heroName": "Selene",
+      "finalScore": 66,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
-          "score": 72,
+          "score": 70,
           "season": "T0",
           "status": "ACTIVE"
         },
         "forest": {
-          "score": 72,
+          "score": 79,
           "season": "T0",
           "status": "ACTIVE"
         },
@@ -40343,12 +42456,107 @@
           "status": "ACTIVE"
         },
         "purerealm": {
-          "score": 66,
+          "score": 79,
           "season": "T0",
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 60,
+          "score": 36,
+          "season": "T1",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 203,
+      "heroName": "Kregor",
+      "finalScore": 66,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 74,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "forest": {
+          "score": 66,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 74,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 79,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 35,
+          "season": "T1",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 263,
+      "heroName": "Ais Wallenstein",
+      "finalScore": 64,
+      "validDebuffsCount": 1,
+      "breakdown": {
+        "volcano": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "forest": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "swamp": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "purerealm": {
+          "score": null,
+          "status": "EXEMPT"
+        },
+        "ice": {
+          "score": 64,
+          "season": "T0",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
+      "heroId": 249,
+      "heroName": "Trix",
+      "finalScore": 58,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "forest": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "swamp": {
+          "score": 75,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "purerealm": {
+          "score": 65,
+          "season": "T0",
+          "status": "ACTIVE"
+        },
+        "ice": {
+          "score": 75,
           "season": "T0",
           "status": "ACTIVE"
         }
@@ -40357,7 +42565,7 @@
     {
       "heroId": 223,
       "heroName": "Serenmira",
-      "finalScore": 58,
+      "finalScore": 50,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -40381,104 +42589,8 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 72,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 243,
-      "heroName": "Serennia",
-      "finalScore": 57,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "forest": {
-          "score": 34,
-          "season": "T1",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        }
-      }
-    },
-    {
-      "heroId": 261,
-      "heroName": "Fidella",
-      "finalScore": 50,
-      "validDebuffsCount": 2,
-      "breakdown": {
-        "volcano": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "forest": {
-          "score": 100,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": null,
-          "status": "EXEMPT"
-        },
-        "purerealm": {
-          "score": null,
-          "status": "EXEMPT"
-        },
-        "ice": {
-          "score": null,
-          "status": "EXEMPT"
-        }
-      }
-    },
-    {
-      "heroId": 235,
-      "heroName": "Tavriel",
-      "finalScore": 48,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 34,
-          "season": "T1",
-          "status": "ACTIVE"
-        },
-        "forest": {
           "score": 32,
           "season": "T1",
-          "status": "ACTIVE"
-        },
-        "swamp": {
-          "score": 65,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
-          "score": 32,
-          "season": "T1",
-          "status": "ACTIVE"
-        },
-        "ice": {
-          "score": 78,
-          "season": "T0",
           "status": "ACTIVE"
         }
       }
@@ -40486,7 +42598,7 @@
     {
       "heroId": 231,
       "heroName": "Begris",
-      "finalScore": 44,
+      "finalScore": 45,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
@@ -40510,42 +42622,42 @@
           "status": "ACTIVE"
         },
         "ice": {
-          "score": 75,
+          "score": 79,
           "season": "T0",
           "status": "ACTIVE"
         }
       }
     },
     {
-      "heroId": 249,
-      "heroName": "Trix",
-      "finalScore": 43,
+      "heroId": 235,
+      "heroName": "Tavriel",
+      "finalScore": 40,
       "validDebuffsCount": 5,
       "breakdown": {
         "volcano": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
+          "score": 34,
+          "season": "T1",
+          "status": "ACTIVE"
         },
         "forest": {
-          "score": 75,
-          "season": "T0",
+          "score": 32,
+          "season": "T1",
           "status": "ACTIVE"
         },
         "swamp": {
-          "score": 75,
-          "season": "T0",
-          "status": "ACTIVE"
-        },
-        "purerealm": {
           "score": 65,
           "season": "T0",
           "status": "ACTIVE"
         },
+        "purerealm": {
+          "score": 32,
+          "season": "T1",
+          "status": "ACTIVE"
+        },
         "ice": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
+          "score": 35,
+          "season": "T1",
+          "status": "ACTIVE"
         }
       }
     },
@@ -40781,105 +42893,6 @@
       }
     },
     {
-      "heroId": 183,
-      "heroName": "Bronn",
-      "finalScore": 14,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "forest": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "swamp": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "purerealm": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "ice": {
-          "score": 70,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 204,
-      "heroName": "Randle",
-      "finalScore": 12,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "forest": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "swamp": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "purerealm": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "ice": {
-          "score": 60,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
-      "heroId": 146,
-      "heroName": "Canisa & Ruke",
-      "finalScore": 10,
-      "validDebuffsCount": 5,
-      "breakdown": {
-        "volcano": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "forest": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "swamp": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "purerealm": {
-          "score": 0,
-          "season": "N/A",
-          "status": "ZERO"
-        },
-        "ice": {
-          "score": 50,
-          "season": "T0",
-          "status": "ACTIVE"
-        }
-      }
-    },
-    {
       "heroId": 255,
       "heroName": "Oren",
       "finalScore": 7,
@@ -40946,6 +42959,39 @@
       }
     },
     {
+      "heroId": 183,
+      "heroName": "Bronn",
+      "finalScore": 6,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "forest": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "swamp": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "purerealm": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "ice": {
+          "score": 32,
+          "season": "T1",
+          "status": "ACTIVE"
+        }
+      }
+    },
+    {
       "heroId": 52,
       "heroName": "Rowan",
       "finalScore": 6,
@@ -40975,6 +43021,39 @@
           "score": 0,
           "season": "N/A",
           "status": "ZERO"
+        }
+      }
+    },
+    {
+      "heroId": 204,
+      "heroName": "Randle",
+      "finalScore": 5,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "forest": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "swamp": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "purerealm": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "ice": {
+          "score": 27,
+          "season": "T1",
+          "status": "ACTIVE"
         }
       }
     },
@@ -41041,6 +43120,39 @@
           "score": 0,
           "season": "N/A",
           "status": "ZERO"
+        }
+      }
+    },
+    {
+      "heroId": 146,
+      "heroName": "Canisa & Ruke",
+      "finalScore": 5,
+      "validDebuffsCount": 5,
+      "breakdown": {
+        "volcano": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "forest": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "swamp": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "purerealm": {
+          "score": 0,
+          "season": "N/A",
+          "status": "ZERO"
+        },
+        "ice": {
+          "score": 23,
+          "season": "T1",
+          "status": "ACTIVE"
         }
       }
     }
